@@ -234,3 +234,51 @@ The repository includes the main application modules and their Windows Forms int
 ---
 
 **AssetFlow – Making Equipment and Asset Management More Organized and Efficient.**
+
+## Application Screenshots
+
+The following screenshots demonstrate the graphical user interface and major functionalities of AssetFlow.
+
+### 1. Authentication
+
+<p align="center">
+  <img src="Screenshots/login.webp" width="420" alt="Login Screen">
+  <img src="Screenshots/signup.webp" width="420" alt="Signup Screen">
+</p>
+
+### 2. Administrator Dashboard and Management
+
+<p align="center">
+  <img src="Screenshots/administrator-dashboard.webp" width="420" alt="Administrator Dashboard">
+  <img src="Screenshots/staff-registration-requests.webp" width="420" alt="Staff Registration Requests">
+</p>
+
+<p align="center">
+  <img src="Screenshots/manage-users.webp" width="420" alt="Manage Users">
+  <img src="Screenshots/create-user.webp" width="420" alt="Create User">
+</p>
+
+<p align="center">
+  <img src="Screenshots/admin-equipment-demands.webp" width="420" alt="Administrator Equipment Demands">
+</p>
+
+### 3. Equipment Officer Dashboard and Management
+
+<p align="center">
+  <img src="Screenshots/equipment-officer-dashboard.webp" width="420" alt="Equipment Officer Dashboard">
+  <img src="Screenshots/manage-equipment.webp" width="420" alt="Manage Equipment">
+</p>
+
+<p align="center">
+  <img src="Screenshots/equipment-inventory.webp" width="420" alt="Equipment Inventory">
+  <img src="Screenshots/borrow-requests.webp" width="420" alt="Borrow Requests">
+</p>
+
+<p align="center">
+  <img src="Screenshots/issue-equipment.webp" width="420" alt="Issue Equipment">
+  <img src="Screenshots/return-equipment.webp" width="420" alt="Return Equipment">
+</p>
+
+<p align="center">
+  <img src="Screenshots/officer-equipment-demands.webp" width="420" alt="Equipment Officer Demands">
+</p>
