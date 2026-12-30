@@ -39,7 +39,7 @@ namespace p
                 return;
             }
 
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 

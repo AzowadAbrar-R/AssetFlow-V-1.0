@@ -13,7 +13,7 @@ namespace p
 {
     public partial class MaintenanceHistory : Form
     {
-        string conStr = "Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;";
+        string conStr = DatabaseConfig.GetConnectionString();
 
         public MaintenanceHistory()
         {

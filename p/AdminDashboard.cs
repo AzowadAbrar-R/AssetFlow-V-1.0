@@ -1,13 +1,7 @@
 ﻿
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
 using System.Data.SqlClient;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace p
@@ -19,7 +13,7 @@ namespace p
             InitializeComponent();
 
             staffRequestsDataGridView.SelectionChanged += staffRequestsDataGridView_SelectionChanged;
-               
+
         }
 
         // FORM LOAD
@@ -37,7 +31,7 @@ namespace p
 
         private void LoadData()
         {
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 
@@ -80,7 +74,7 @@ namespace p
 
         private void LoadStaffRequests()
         {
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 

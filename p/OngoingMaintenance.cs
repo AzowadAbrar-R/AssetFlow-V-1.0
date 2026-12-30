@@ -14,7 +14,7 @@ namespace p
 {
     public partial class OngoingMaintenance : Form
     {
-        string conStr = "Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;";
+        string conStr = DatabaseConfig.GetConnectionString();
 
         int selectedTicketId = 0;
 

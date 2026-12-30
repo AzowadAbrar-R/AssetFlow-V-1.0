@@ -20,7 +20,7 @@ namespace p
 
         void LoadData()
         {
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 
@@ -53,8 +53,7 @@ namespace p
 
         void LoadRecentRequests()
         {
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;TrustServerCertificate=True;");
-
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
             con.Open();
 
             SqlCommand cmd = new SqlCommand( "SELECT TOP 5 RequestID, RequestDate, ExpectedReturnDate, TotalRequestedQuantity, RequestStatus FROM vw_BorrowRequests WHERE BorrowerID=@id ORDER BY RequestDate DESC, RequestID DESC", con);

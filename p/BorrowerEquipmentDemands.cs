@@ -10,10 +10,8 @@ namespace p
 {
     public partial class BorrowerEquipmentDemands : Form
     {
-        private string connectionString =
-            "Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;" +
-            "Initial Catalog=AssetFlowDB;" +
-            "User ID=sa;Password=YOUR_SQL_PASSWORD;TrustServerCertificate=True;";
+        private string connectionString = DatabaseConfig.GetConnectionString();
+     
 
         private bool isLoading = false;
 

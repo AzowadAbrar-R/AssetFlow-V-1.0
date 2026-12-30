@@ -63,7 +63,7 @@ namespace p
 
         private void LoadCounters()
         {
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 
@@ -95,7 +95,7 @@ namespace p
 
         private void LoadCategories()
         {
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 
@@ -144,7 +144,7 @@ namespace p
 
         private void LoadData()
         {
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 
@@ -245,7 +245,7 @@ namespace p
             int assetID = Convert.ToInt32(
                 equipmentInventoryDataGridView.SelectedRows[0].Cells["colAssetID"].Value);
 
-            SqlConnection con = new SqlConnection("Data Source=DESKTOP-613IGL7\\SQLEXPRESS2025;Initial Catalog=AssetFlowDB;User ID=sa;Password=YOUR_SQL_PASSWORD;");
+            SqlConnection con = new SqlConnection(DatabaseConfig.GetConnectionString());
 
             con.Open();
 
